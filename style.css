@@ -1,0 +1,47 @@
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #d7cbcb;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: #cbc3c3;
+  color: rgb(215, 162, 77);
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: #d9e3df;
+  color: rgb(224, 171, 114);
+}body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #cc8e5c;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #0077cc;
+}
+
+.topnav {
+  background-color: #333;
+  overflow: hidden;
+}
+
+.kontakt {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+
